@@ -1,6 +1,6 @@
 import sys
 from PIL import Image, ImageChops, ImageFilter, ImageDraw
-plano,fondo,salida=sys.argv[1:4]; esc=0.82; alpha=int(float(sys.argv[4])*255) if len(sys.argv)>4 else 235
+plano,fondo,salida=sys.argv[1:4]; esc=0.92; alpha=int(float(sys.argv[4])*255) if len(sys.argv)>4 else 235
 W=H=1200
 im=Image.open(plano).convert("RGB")
 bgc=Image.new("RGB",im.size,(14,16,20))
