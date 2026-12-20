@@ -1,6 +1,6 @@
-import sys; sys.path.insert(0,'/home/claude/pruebas-img')
+import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estilo-nuevo"))
 from estilo import *
-c=ventana(1,"IA Y EQUIPOS","Buena para mi bolsillo.","Mala para el de los demás.","Así ven la IA casi medio millón de sus usuarios.")
+c=ventana("IA Y EQUIPOS","Buena para mi bolsillo.","Mala para el de los demás.","Así ven la IA casi medio millón de sus usuarios.",num=1)
 py0,py1=Y0+375,Y0+745; w=455; gx=[L,L+w+30]
 for i,(x) in enumerate(gx):
     c.rect(x,py0,x+w,py1,PANEL,r=18,outline=BORDE,width=2)

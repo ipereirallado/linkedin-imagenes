@@ -1,6 +1,6 @@
-import sys; sys.path.insert(0,'/home/claude/pruebas-img')
+import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estilo-nuevo"))
 from estilo import *
-c=ventana(3,"DATOS","¿Cuántos clientes activos?","Depende de a quién preguntes.","Tres áreas, tres definiciones y tres cifras distintas.")
+c=ventana("DATOS","¿Cuántos clientes activos?","Depende de a quién preguntes.","Tres áreas, tres definiciones y tres cifras distintas.",num=3)
 py0,py1=Y0+375,Y0+745
 c.rect(L,py0,X1-70,py1,PANEL,r=18,outline=BORDE,width=2)
 mono(c,(L+26,py0+34),"UNA PALABRA",16,SUB)

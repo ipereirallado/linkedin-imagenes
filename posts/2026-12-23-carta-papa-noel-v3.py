@@ -1,7 +1,8 @@
-import sys, random; sys.path.insert(0,'/home/claude/pruebas-img')
+import random
+import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estilo-nuevo"))
 from estilo import *
 ROJO="#b5484b"; ORO="#d1a94e"; VERDE1="#1f4a3c"; VERDE2="#2a5d4b"; NIEVE="#cfd6e0"
-c=ventana(1,"IA Y EQUIPOS","Querido Papá Noel:","antes que IA, lo básico.","La carta de muchos equipos para 2027.")
+c=ventana("IA Y EQUIPOS","Querido Papá Noel:","antes que IA, lo básico.","La carta de muchos equipos para 2027.",num=1)
 py0,py1=Y0+372,Y1-86
 random.seed(3)
 for zona,nz in [((760,Y0+70,X1-30,Y0+250),45),((700,Y1-75,X1-30,Y1-70),1),((X0+30,Y1-60,780,Y1-15),12)]:
@@ -16,7 +17,6 @@ for _ in range(70):
     c.d.ellipse([R(x-r),R(y-r),R(x+r),R(y+r)],fill=random.choice(["#3a4556","#4a5668","#5c687a"]))
 mono(c,(L+26,py0+30),"LA CARTA",16,SUB)
 from PIL import ImageFont
-MANO="/home/claude/linkedin-imagenes/fuentes/Caveat-wght.ttf"
 def mano(xy,t,size,col="#24387a",peso=500):
     f=ImageFont.truetype(MANO,int(size*2)); 
     try: f.set_variation_by_axes([peso])
